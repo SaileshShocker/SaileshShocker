@@ -1,92 +1,123 @@
-[![MasterHead](https://github.com/SaileshShocker/SaileshShocker/blob/main/passionate%20data%20science%20developer%20sailesh%20gif.gif?raw=true)](https://github.com/SaileshShocker/SaileshShocker/blob/main/passionate%20data%20science%20developer%20sailesh%20gif.gif)
-  
+<!-- ============ HEADER ============ -->
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Sailesh</h1>
-<h3 align="center">A passionate Data Science and AI Developer</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0e75b6,100:5b2a86&text=Sailesh%20S&fontColor=ffffff&fontSize=62&fontAlignY=36&desc=AI%20%2F%20GenAI%20Engineer&descSize=24&descAlignY=58&animation=fadeIn" alt="Sailesh S - AI / GenAI Engineer" width="100%" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=saileshshocker&label=Profile%20views&color=0e75b6&style=flat" alt="saileshshocker" /> </p>
-
-
-<p align="left"> <a href="https://twitter.com/shockersailesh" target="blank"><img src="https://img.shields.io/twitter/follow/shockersailesh?logo=twitter&style=for-the-badge" alt="shockersailesh" /></a> </p>
-
-<!-- <h1 align="left">I'm Sailesh👋</h1>  -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ShockerSailesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Shockersailesh" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/sailesh-shocker/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Sailesh Sivan" height="30" width="40" /></a>
-<a href="https://www.instagram.com/__sailesh_shocker__/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="SaileshShocker" height="30" width="40" /></a>
-
-</p>
-<br>
-
-
-
-<a href="https://drive.google.com/file/d/1IeRqIS62cH0GtREZ77HpOVm1pg-ohmvu/view?usp=sharing" style="float:right" download>
-  <img src="https://img.freepik.com/free-icon/curriculum_318-340194.jpg?w=2000" alt="download"  width="80" height="80">
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=0E75B6&center=true&vCenter=true&width=780&lines=4%2B+years+building+AI+%26+GenAI+solutions;RAG+pipelines+%C2%B7+LLM+evaluation+%C2%B7+observability;Agentic+workflows+with+LangChain%2C+LangGraph+%26+MCP;From+idea+to+production%2C+end+to+end" alt="Typing animation" />
 </a>
 
+<br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-visitsailesh.vercel.app-0e75b6?style=for-the-badge&logo=vercel&logoColor=white)](https://visitsailesh.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sailesh--shocker-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sailesh-shocker/)
+[![Email](https://img.shields.io/badge/Email-sailesh.shocker%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sailesh.shocker@gmail.com)
+[![X](https://img.shields.io/badge/X-@ShockerSailesh-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/ShockerSailesh)
 
-<h2 align="left">About</h2> 
+![Open to work](https://img.shields.io/badge/Open%20to%20work-AI%20%2F%20GenAI%20Engineer%20%C2%B7%20Data%20Scientist-2ea44f?style=flat-square)
+![Location](https://img.shields.io/badge/Open%20to%20relocate-Bengaluru%20%C2%B7%20Worldwide-lightgrey?style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=saileshshocker&label=Profile%20views&color=0e75b6&style=flat-square)
 
-🚀 Passionate AI/GenAI Engineer with 3.5+ years of hands-on experience turning raw data into meaningful insights and building AI-powered solutions that drive real business impact.
+</div>
 
-📊 I specialize in:
+---
 
-📈 Data Analytics & Business Intelligence
+## 👋 About me
 
-🤖 Machine Learning & AI
+I'm an **AI / GenAI engineer with 4+ years of experience** turning data into working products. I build and ship **RAG systems, LLM-powered tools and AI agents**, and I care about the parts that make them reliable in production: **retrieval quality, evaluation, observability, cost and latency**.
 
-💬 Natural Language Processing (NLP)
+I like owning a solution end to end, from the first conversation with the people who need it to the deployed app they use every day.
 
-📚 Large Language Models (LLMs)
+- 🔎 **RAG pipelines**: retrieval, reranking and context injection for knowledge-grounded assistants
+- 📏 **LLM evaluation and observability**: benchmarking models on quality, latency and cost
+- 🤖 **Agentic workflows**: tool calling with LangChain, LangGraph and MCP
+- ⚙️ **Automation**: GenAI tools that remove hours of manual work for sales, marketing and partnerships teams
+- 👁️ **Computer vision**: detection models built and deployed with OpenCV
+- 🌱 **Currently exploring**: deeper agentic AI and scalable cloud-based GenAI architectures
 
-🎨 Generative AI
+---
 
-🔎 RAG Pipelines & Retrieval-Augmented Systems
-→ Retrieval, ranking, and context injection for knowledge-grounded AI assistants
+## 🚀 Featured projects
 
-👁️‍🗨️ Computer Vision
-→ Built & deployed multiple detection models from scratch
+| Project | What it does | Built with |
+|---|---|---|
+| **[Personal AI Assistant](https://yourpersonalaiassistant.vercel.app/)** | Self-serve, multi-tenant SaaS that turns a document or website into a RAG-grounded chatbot with live source citations and an embeddable chat widget. Hybrid vector + full-text search, OpenAI and Gemini supported. | `FastAPI` `Next.js` `MongoDB Atlas` `Vercel` |
+| **[AI Data Analyst](https://youraidataanalyst.vercel.app/)** | Ask questions in plain English and get safe, read-only SQL/MongoDB queries back, with charts, tables and written summaries. Schema pruning, verified examples and result review for accuracy; retries, model fallback, caching and a job queue for reliability. Google sign-in, dashboards, scheduled alerts and PDF/dbt/Python export. | `Python` `FastAPI` `React` `TypeScript` `Gemini` `MongoDB` |
+| **PII Detection & Masking** | Detects PII across published articles and documents and masks it, with user control over what to mask or ignore. MongoDB `$regex` for text; Azure Vision OCR plus computer vision to find and mask regions in images. | `Python` `MongoDB` `Azure Vision OCR` `Computer Vision` |
+| **BVP Tool** | Generates a Business Value Proposition deck for each sales lead in **under a minute instead of 3–4 hours**. Pulls pain points from call transcripts with OpenAI and answers them through a RAG-based search assistant. Full web app on Azure with org-only SSO. | `Azure` `OpenAI` `RAG` `SSO` |
+| **Excel Proposal Automation** | AI-powered proposal responses inside Excel through a custom add-in and an enterprise knowledge-search API, cutting **~5–6 hours of work to under a minute**. | `Excel add-in` `RAG` `REST APIs` |
+| **MS Teams Meeting Bot + AI Add-in** | Joins online meetings, writes minutes of meeting, extracts action items and answers questions from internal knowledge. The add-in brings personal chat and channel mentions with knowledge-grounded answers. | `Microsoft Teams` `LLMs` `RAG` |
+| **Seatbelt, Smoking & Cellphone Detection** | Computer vision system that flags smoking, cellphone use and seatbelt compliance in traffic footage. | `OpenCV` `Python` |
 
-🛠️ My tech stack includes:
+<sub>More work (Power BI dashboards, Flask and Azure Functions apps, Sisi chatbot, Doctor-AI) is on my <a href="https://visitsailesh.vercel.app/">portfolio</a>.</sub>
 
-🐍 Python
+---
 
-💾 SQL & MongoDB
+## 🛠️ Tech stack
 
-📂 Databases (relational + NoSQL)
+**Languages & frameworks**
 
-☁️ AWS, Azure, Google Cloud Platform
+<img src="https://skillicons.dev/icons?i=py,fastapi,flask,nextjs,react,ts,mongodb,mysql&perline=8" alt="Languages and frameworks" />
 
-⚙️ Automation with MS Power Automate
+**GenAI & ML**
 
-💻 Flask & Streamlit for web apps
+![LangChain](https://img.shields.io/badge/LangChain-1c3c3c?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1c3c3c?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-5b2a86?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-Hybrid%20Search%20%2B%20Reranking-0e75b6?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285f4?style=flat-square&logo=googlegemini&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-f7931e?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337ab7?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5c3ee8?style=flat-square&logo=opencv&logoColor=white)
 
-📊 Power BI for dashboarding & data storytelling
+**Cloud, BI & tools**
 
-✨ I blend technical depth with business strategy to help teams make smarter, data-driven decisions through AI and analytics.
+<img src="https://skillicons.dev/icons?i=azure,aws,gcp,vercel,git,github,linux&perline=7" alt="Cloud and tools" />
 
-🌱 Currently exploring deeper into Agentic AI, RAG architectures, and scalable cloud-based GenAI solutions.
+![Power BI](https://img.shields.io/badge/Power%20BI-f2c811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-e97627?style=flat-square&logo=tableau&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2ead33?style=flat-square&logo=playwright&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066ff?style=flat-square&logo=powerautomate&logoColor=white)
 
-☕ Fueled by curiosity, clean code, and coffee.
+---
 
-Let's connect and create something impactful together! 💡
- 
+## 💼 Experience
 
+| Role | Focus |
+|---|---|
+| **Data Analyst, Associate Data Scientist**<br/>Kovai.co | AI and RAG pipelines, model and LLM evaluation, LLM observability, GenAI automation across sales, marketing and partnerships |
+| **Data Scientist, SDE1**<br/>The Millionvisions | NLP and computer vision models deployed as multi-modal AI solutions |
+| **Data Associate & Analyst**<br/>Salesken.ai | Analytics and BI on production datasets with Python, SQL and ML |
+| **Internships**<br/>Salesken.ai · ismileTechnologies | Model evaluation, Tableau dashboards, BigQuery ML email prioritization, Gmail API integration |
 
+**Education:** B.E. Computer Science and Engineering, Karpagam Academy of Higher Education (2016–2020)
+**Certifications:** Microsoft Power BI Data Analyst Associate · IBM Data Science Professional Certificate · Machine Learning (Stanford)
 
-<h3 align="left">Languages and Tools:</h3>
-<p><a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tableau.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="Tableau" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <imgsrc="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a><a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> <a href="https://cloud.google.com/bigquery/?utm_source=google&utm_medium=cpc&utm_campaign=japac-IN-all-en-dr-bkws-all-pkws-trial-e-dr-1009882&utm_content=text-ad-none-none-DEV_c-CRE_634266747502-ADGP_Hybrid%20%7C%20BKWS%20-%20EXA%20%7C%20Txt%20~%20Data%20Analytics_BigQuery_gcp%20bigquery_get-KWID_43700074201093260-aud-1596662388934%3Akwd-524819710981&userloc_20469-network_g&utm_term=KW_get%20google%20bigquery&gclid=CjwKCAiAzp6eBhByEiwA_gGq5Jzfo6H6KpFvXGQn_UIKeySwQvVfZyeBzvtKNFGjAWXJkNP8p1mYbRoCxdgQAvD_BwE&gclsrc=aw.ds" target="_blank" rel="noreferrer"> <img src="https://marketplace.workiva.com/sites/marketplace/files/images/logos/google-query-logo-16-7-en.svg" alt="Google Big Query" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a><a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-</p>
-<br>
+---
 
+## 📊 GitHub stats
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=saileshshocker" alt="saileshshocker" /></a> </p>
-<br>
+<div align="center">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saileshshocker&show_icons=true&locale=en&layout=compact" alt="saileshshocker" /></p>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SaileshShocker&theme=tokyonight" alt="Profile details" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SaileshShocker&theme=tokyonight" alt="Most used languages" />
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=saileshshocker&show_icons=true&locale=en" alt="saileshshocker" /></p>
+<img src="https://streak-stats.demolab.com?user=saileshshocker&hide_border=true&theme=tokyonight" alt="Contribution streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's build something useful together
+
+I'm open to **AI / GenAI Engineer and Data Scientist roles**. If you're working on RAG, agents, applied LLM products or ML, I'd love to talk.
+
+[**Visit my portfolio →**](https://visitsailesh.vercel.app/) &nbsp;·&nbsp; [**Connect on LinkedIn →**](https://www.linkedin.com/in/sailesh-shocker/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:5b2a86,100:0e75b6&section=footer" width="100%" alt="" />
+
+</div>
